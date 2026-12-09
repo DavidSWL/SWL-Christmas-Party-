@@ -143,3 +143,42 @@ body.host .wrap{max-width:1180px;margin:0 auto;padding:18px 16px 40px;display:fl
 .gate h1{margin:0;font-family:var(--serif);font-size:34px;color:var(--gold)}
 .gate input{height:52px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:22px var(--sans);text-align:center;letter-spacing:.3em}
 @media (prefers-reduced-motion:reduce){.confetti{display:none}.open i{animation:none}}
+
+
+/* ---------- Phone: Candy Cane theme ---------- */
+body.vote{--cc-red:#A32035;--cc-deep:#5A0D19;--cc-pink:#F6D4DA;--cc-green:#1F6B45;--fest:'Mountains of Christmas',var(--serif);background:radial-gradient(circle at 50% 0%,#A32035 0%,#5A0D19 70%) fixed;background-color:#5A0D19}
+body.vote .ph{position:relative;z-index:1}
+.ph-stripe{height:16px;background:repeating-linear-gradient(135deg,#fff 0 12px,#C8102E 12px 24px)}
+.ph-orn{display:block;width:100%;height:60px;overflow:visible}
+.ph-orn .sw{animation:sway 3.2s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+body.vote .ph-head{padding:0 20px 14px;border-bottom:0}
+body.vote .ph-top{color:var(--cc-red)}
+body.vote .ph-top span:first-child{font-family:var(--fest);font-weight:700;font-size:27px;color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.25)}
+body.vote .ph-top span:last-child:not(:empty){background:#fff;color:var(--cc-red);padding:4px 10px;border-radius:999px}
+body.vote .ph-q{color:#fff}
+body.vote .ph-es{color:var(--cc-pink)}
+body.vote .search{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);color:#fff}
+body.vote .search::placeholder{color:var(--cc-pink)}
+body.vote .name{background:#fff;border-color:#fff;color:var(--cc-deep)}
+body.vote .name i{border-color:#C8102E}
+body.vote .name[aria-pressed="true"]{background:var(--cc-green);border-color:var(--gold2);color:#fff}
+body.vote .name[aria-pressed="true"] i{background:var(--gold2);border-color:var(--gold2)}
+body.vote .ph-foot{background:linear-gradient(transparent,var(--cc-deep) 30%)}
+body.vote .big{background:repeating-linear-gradient(135deg,#fff 0 14px,#F3D9DD 14px 28px);color:var(--cc-red);border:3px solid #fff}
+body.vote .big:disabled{background:rgba(255,255,255,.18);border-color:transparent;color:var(--cc-pink)}
+body.vote .link{color:#fff}
+body.vote .noresult{color:var(--cc-pink)}
+body.vote .center h2{font-family:var(--fest);font-size:44px;color:#fff}
+body.vote .center .es{color:var(--gold2)}
+body.vote .center p{color:var(--cc-pink)}
+body.vote .bigorn{font-size:64px;line-height:1;filter:drop-shadow(0 4px 8px rgba(0,0,0,.3))}
+body.vote .check{background:var(--cc-green);border-color:#fff}
+body.vote .you{background:#fff;border-color:#fff;color:var(--cc-deep)}
+body.vote .you b{color:var(--cc-red)}
+body.vote .steps div{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.25);color:#fff}
+body.vote .steps small{color:var(--cc-pink)}
+.snowfall{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.snowfall i{position:absolute;top:-10px;border-radius:50%;background:#fff;animation:snow linear infinite}
+@keyframes snow{to{transform:translate3d(20px,110vh,0)}}
+@media (prefers-reduced-motion:reduce){.snowfall,.ph-orn .sw{animation:none}.snowfall{display:none}}

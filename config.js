@@ -5,10 +5,18 @@ window.SWL_CONFIG = {
 
   // 1) Paste your Firebase web app settings here (from Firebase > Project settings > Your apps).
   //    While this is null, the site runs in DEMO mode: it works across tabs on one computer only.
-  firebase: null,
+  firebase: {
+  apiKey: "AIzaSyBWNrrnNz7AdS_gJuDsaVPC_3yWTvXxzLk",
+  authDomain: "swl-party.firebaseapp.com",
+  databaseURL: "https://swl-party-default-rtdb.firebaseio.com",
+  projectId: "swl-party",
+  storageBucket: "swl-party.firebasestorage.app",
+  messagingSenderId: "1094602848157",
+  appId: "1:1094602848157:web:5e39a0333f1fc8b5c3e174"
+};,
 
   // 2) PIN for the host controls page (host.html). Change it before the party.
-  hostPin: "1211",
+  hostPin: "1672",
 
   // 3) Who people can vote for. Add or remove names here.
   names: [

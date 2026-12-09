@@ -14,7 +14,7 @@ window.SWL_CONFIG = {
   names: [
     "Alfredo Rosas", "David Eufracio", "Jacqui Orlandos", "Jessica Nesci-Mendoza", "Kim Thrall", "Luis Espino",
     "Sebastian Gomez", "Ricardo Gonzalez", "Sydney Smith", "Tanya Soto", "Travis Gillespie", "Yocelin Reynoso Prado", 
-    "Casey Silva", "Sandy Hansen", "Paul Hansen", "Dan Hansen", "Bryan Hansen", "Todd Shaw", "Jim Cunningham", "Chris Mello", "Jesus Carrillo", "Sara Zeveh", "Aunjenin Andino" 
+    "Casey Silva", "Sandy Hansen", "Paul Hansen", "Dan Hansen", "Bryan Hansen", "Todd Shaw", "Jim Cunningham", "Chris Mello", "Jesus Carrillo", "Aunjenin Andino" 
   ],
 
   // 4) The rounds: [English, Spanish, short label for the host list]

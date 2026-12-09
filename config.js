@@ -13,7 +13,7 @@ window.SWL_CONFIG = {
   storageBucket: "swl-party.firebasestorage.app",
   messagingSenderId: "1094602848157",
   appId: "1:1094602848157:web:5e39a0333f1fc8b5c3e174"
-};,
+},
 
   // 2) PIN for the host controls page (host.html). Change it before the party.
   hostPin: "1672",
